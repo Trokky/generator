@@ -39,8 +39,8 @@ export function withDefaults(input: PartialConfig): ProjectConfig {
     images: pick('images') as ProjectConfig['images'],
     parts: pick('parts') as ProjectConfig['parts'],
     content: pick('content') as ProjectConfig['content'],
-    // 3.6: TrokkyCore takes `env`, which the Workers entry passes
-    trokkyVersion: input.trokkyVersion ?? '^3.6.2',
+    // 3.6: TrokkyCore takes `env`, which the Workers entry passes; 3.6.8: Studio security fix
+    trokkyVersion: input.trokkyVersion ?? '^3.6.8',
   }
 }
 
